@@ -8,6 +8,12 @@ Het doel van de opdracht was om een oefening te doen in UI-events waarin je expe
 ![WhatsApp Image 2022-12-16 at 13 06 02 (2)](https://user-images.githubusercontent.com/112861144/208094816-d0ba62d9-0a20-4db4-b32b-471dc2227f87.jpeg)
 
 ## Bouwen
-`Codes button 1 - `
-`CSS:`
-`Javascript`
+Codes button 1 - 
+> CSS:
+> Javascript:
+
+Codes button 2 - 
+> CSS:
+> Javascript:
+
+
