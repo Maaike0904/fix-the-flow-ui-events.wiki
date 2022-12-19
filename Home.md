@@ -9,43 +9,43 @@ Het doel van de opdracht was om een oefening te doen in UI-events waarin je expe
 
 ## Bouwen
 Codes button 1 - Frontend `color-show`
-> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L83-L100
 <br> Javascript:
 
 Codes button 2 - Design `down`
-> CSS:
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L83-L100
 <br> Javascript:
 
 Codes button 3 - & `turn`
-> CSS:
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L138-L156
 <br> Javascript:
 
 Codes button 4 - Development `shake`
-> CSS:
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L158-L188
 <br> Javascript:
 
 Codes button 5 - Sprint 5 `rainbow`
-> CSS:
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L158-L188
 <br> Javascript:
 
 Codes button 6 - Fix `larger`
-> CSS:
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L225-L249
 <br> Javascript:
 
-Codes button 7 - The `ripple`
-> CSS:
+Codes button 7 - The `wiggle`
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L251-L284
 <br> Javascript:
 
 Codes button 8 - Flow `rond`
-> CSS:
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L286-L317
 <br> Javascript:
 
-Codes button 9 - User `bubbles`
-> CSS:
+Codes button 9 - User `blink`
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L319-L343
 <br> Javascript:
 
-Codes button 10 - Interface `blurry`
-> CSS:
+Codes button 10 - Interface `change`
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L345-L377
 <br> Javascript:
 
 ## Integreren
