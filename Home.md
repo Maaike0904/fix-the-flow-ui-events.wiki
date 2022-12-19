@@ -16,4 +16,35 @@ Codes button 2 -
 > CSS:
 <br> Javascript:
 
+Codes button 3 - 
+> CSS:
+<br> Javascript:
+
+Codes button 4 - 
+> CSS:
+<br> Javascript:
+
+Codes button 5 - 
+> CSS:
+<br> Javascript:
+
+Codes button 6 - 
+> CSS:
+<br> Javascript:
+
+Codes button 7 - 
+> CSS:
+<br> Javascript:
+
+Codes button 8 - 
+> CSS:
+<br> Javascript:
+
+Codes button 9 - 
+> CSS:
+<br> Javascript:
+
+Codes button 10 - 
+> CSS:
+<br> Javascript:
 
