@@ -8,43 +8,43 @@ Het doel van de opdracht was om een oefening te doen in UI-events waarin je expe
 ![WhatsApp Image 2022-12-16 at 13 06 02 (2)](https://user-images.githubusercontent.com/112861144/208094816-d0ba62d9-0a20-4db4-b32b-471dc2227f87.jpeg)
 
 ## Bouwen
-Codes button 1 - 
+Codes button 1 - Frontend `color-show`
 > CSS:
 <br> Javascript:
 
-Codes button 2 - 
+Codes button 2 - Design `down`
 > CSS:
 <br> Javascript:
 
-Codes button 3 - 
+Codes button 3 - & `turn`
 > CSS:
 <br> Javascript:
 
-Codes button 4 - 
+Codes button 4 - Development `shake`
 > CSS:
 <br> Javascript:
 
-Codes button 5 - 
+Codes button 5 - Sprint 5 `rainbow`
 > CSS:
 <br> Javascript:
 
-Codes button 6 - 
+Codes button 6 - Fix `larger`
 > CSS:
 <br> Javascript:
 
-Codes button 7 - 
+Codes button 7 - The `ripple`
 > CSS:
 <br> Javascript:
 
-Codes button 8 - 
+Codes button 8 - Flow `rond`
 > CSS:
 <br> Javascript:
 
-Codes button 9 - 
+Codes button 9 - User `bubbles`
 > CSS:
 <br> Javascript:
 
-Codes button 10 - 
+Codes button 10 - Interface `blurry`
 > CSS:
 <br> Javascript:
 
