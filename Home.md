@@ -10,10 +10,10 @@ Het doel van de opdracht was om een oefening te doen in UI-events waarin je expe
 ## Bouwen
 Codes button 1 - 
 > CSS:
-> Javascript:
+<br> Javascript:
 
 Codes button 2 - 
 > CSS:
-<br>> Javascript:
+<br> Javascript:
 
 
