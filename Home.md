@@ -49,5 +49,7 @@ Codes button 10 - Interface `change`
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L99-L107
 
 ## Integreren
+Ik heb leertaak geforkt en via GitHub-desktop de code gekloond naar mijn VS-code.  Ik ben daarna verder gaan bouwen met de voorbeeldcode die we hebben gekregen om in te werken.
 
 ## Testen
+Ik heb de live server meerdere keren gebruikt als ik iets had aangepast om te controleren of alles goed gaat. Dit is een standaard extensie die ik gebruik om te kijken of alles goed werkt. Ik gebruik Google Chrome om het online te bekijken.
