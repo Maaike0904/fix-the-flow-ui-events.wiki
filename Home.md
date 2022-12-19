@@ -9,7 +9,7 @@ Het doel van de opdracht was om een oefening te doen in UI-events waarin je expe
 
 ## Bouwen
 Codes button 1 - Frontend `color-show`
-> CSS:
+> CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css
 <br> Javascript:
 
 Codes button 2 - Design `down`
