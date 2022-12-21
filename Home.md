@@ -8,6 +8,16 @@ Het doel van de opdracht was om een oefening te doen in UI-events waarin je expe
 ![WhatsApp Image 2022-12-21 at 16 46 06](https://user-images.githubusercontent.com/112861144/208946173-7297ae5c-ec42-49a3-bb15-81e383427974.jpeg)
 
 ## Bouwen
+
+De basisstructuur van de buttons:
+Elke button bestaat uit een 
+
+Elk button bevat een animation-name en een animation-duration. Met animation-name, geef je de animation een naam en met een animation-duration geef je aan hoe lang het animation moet duren.
+
+Om de animation te kunnen maken (laten werken) moet je een @keyframe gebruiken. Elk button bevat dus een @keyframe. Het verschild per button welke waarde (elementen) erin de @keyframes moet. Bekijk de code, om achter te komen welke waarde elk button heeft bij de @keyframes.
+
+Ik heb JavaScript gebruikt om de buttons klikbaar te maken. Ik heb eerst een button opgeroepen (html document) dat doe je met een .querySelector (Let). Daarna een addEventListener aangemaakt, daar geef je aan wat het moet doen, dus klikken. Op het laatst voeg je een functie toe (classList.) daar geef je precies aan hoe het moet gebeuren.
+
 Codes button 1 - Frontend `color-show`
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L83-L100
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L11-L17
