@@ -28,71 +28,70 @@ Om de animation te kunnen maken (laten werken) moet je een @keyframe gebruiken. 
 
 Ik heb JavaScript gebruikt om de buttons klikbaar te maken. Ik heb eerst een button opgeroepen (html document) dat doe je met een .querySelector (Let). Daarna een addEventListener aangemaakt, daar geef je aan wat het moet doen, dus klikken. Op het laatst voeg je een functie toe (classList.) daar geef je precies aan hoe het moet gebeuren.
 
-Codes button 1 - Frontend `color-show`
-
+**Codes button 1 - Frontend **`color-show`
 <br>Korte uitleg:
 Het element krijgt een andere kleur in de animatie op 0%. Deze animatie heeft een duration van 3 seconden.
 
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L83-L100
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L11-L17
 
-Codes button 2 - Design `down`
+**Codes button 2 - Design **`down`
 <br>Korte uitleg:
 Op 6 verschillende percentages krijgt de button een andere transform scale en translate Y.
 
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L102-L136
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L19-L27
 
-Codes button 3 - & `turn`
+**Codes button 3 - &** `turn`
 <br>Korte uitleg:
 De button krijgt op een keyframe van 0% een transform rotate van 360 graden. De animatie duurt een halve seconde en gaat 1 keer rond.
 
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L138-L156
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L29-L37
 
-Codes button 4 - Development `shake`
+**Codes button 4 - Development** `shake`
 <br>Korte uitleg:
 Op 5 verschillende momenten krijgt de button een andere waarde van de transform rotate. Dit gaat van 0,0,20,-20 weer terug naar 0.
 
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L158-L188
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L39-L47
 
-Codes button 5 - Sprint 5 `rainbow`
+**Codes button 5 - Sprint 5** `rainbow`
 <br>Korte uitleg:
 De button krijgt op 6 momenten een andere background kleur. 0% = red, 20% = orange, 40% = yellow, 60% = green, 80% = blue en 100% = purple.
 
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L190-L223
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L49-L57
 
-Codes button 6 - Fix `larger`
+**Codes button 6 - Fix** `larger`
 <br> Korte uitleg:
 Op 0% krijgt de button een transform scale van 1, op 50% een scale van 1.5 en op 100% weer een scale van 1 (zoals die ook begon).
 
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L225-L249
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L59-L67
 
-Codes button 7 - The `wiggle`
+**Codes button 7 - The** `wiggle`
 <br>Korte uitleg:
 De button krijgt 6 verschillende transform scales en translateX'. Deze animatie duurt in totaal 1 seconde en voert zich 1 keer uit.
 
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L251-L284
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L69-L77
 
-Codes button 8 - Flow `rond`
+**Codes button 8 - Flow** `rond`
 <br>Korte uitleg:
 De knop heeft op 0% en 100% dezelfde waardes. De button heeft een border radius van 2em en een font-size van 2em. Op de 50% wordt de font-size 1em en krijgt de button een breedte en hoogte van 3.5em.
 
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L286-L317
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L79-L87
 
-Codes button 9 - User `blink`
+**Codes button 9 - User** `blink`
 <br>Korte uitleg:
 Op 0% en 100% krijgt de button een opacity van 100%, en op 50% een opacity van 0%. De animation duration is 0.2 seconden en speelt zich 6 keer achter elkaar af. Hierdoor krijg je snel een knipperend effect.
 
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L319-L343
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L89-L97
 
-Codes button 10 - Interface `change`
+**Codes button 10 - Interface** `change`
 <br>Korte uitleg:
 De button krijgt op 0% en 100% dezelfde achtergrondkleur, tekstkleur en randkleur. Hierbij zijn de randkleur en tekstkleur hetzelfde. Op de 50% worden de tekstkleur+randkleur de kleur van de achtergrond omgedraaid met elkaar.
 
