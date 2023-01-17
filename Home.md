@@ -3,9 +3,19 @@ Het doel van de opdracht was om een oefening te doen in UI-events waarin je expe
 
 ## Ontwerpen
 ![WhatsApp Image 2022-12-21 at 16 46 07](https://user-images.githubusercontent.com/112861144/208946097-19a2e4a3-39e7-40c9-aab2-707911f03458.jpeg)
+<br>1- Als je op de button klikt komt er een andere kleur, en als je los laat gaat hij weer terug naar normaal.
+<br>2- Bij klik gaat de button omlaag en daarna gelijk weer omhoog.
+<br>3- Button draait een rondje linksom op zijn plek.
 ![WhatsApp Image 2022-12-21 at 16 46 06 (2)](https://user-images.githubusercontent.com/112861144/208946125-d27ca444-238f-4522-8f2d-15d63036d75b.jpeg)
+<br>4- Button schud op zijn plek.
+<br>5- Regenboogkleur komt van links naar rechts in de button.
+<br>6- Bij het intoetsen van een button wordt de button groter, en bij loslaten weer normaal.
 ![WhatsApp Image 2022-12-21 at 16 46 06 (1)](https://user-images.githubusercontent.com/112861144/208946157-11b79645-4672-404f-a046-3e5190972ccc.jpeg)
+<br>7- Knop gaat van links naar rechts en weer terug op de plek.
+<br>8- Button wordt rond als je erop klikt en daarna weer ovaal.
+<br>9- Bij klikken wordt de button achter elkaar onzichtbaar en zichtbaar, waardoor je een knipperend effect hebt.
 ![WhatsApp Image 2022-12-21 at 16 46 06](https://user-images.githubusercontent.com/112861144/208946173-7297ae5c-ec42-49a3-bb15-81e383427974.jpeg)
+<br>10- Bij klikken worden de outlines en binnenkant met elkaar verwisseld, en gaat daarna weer automatisch terug naar normaal.
 
 ## Bouwen
 
