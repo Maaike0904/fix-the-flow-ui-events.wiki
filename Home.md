@@ -28,14 +28,14 @@ Om de animation te kunnen maken (laten werken) moet je een @keyframe gebruiken. 
 
 Ik heb JavaScript gebruikt om de buttons klikbaar te maken. Ik heb eerst een button opgeroepen (html document) dat doe je met een .querySelector (Let). Daarna een addEventListener aangemaakt, daar geef je aan wat het moet doen, dus klikken. Op het laatst voeg je een functie toe (classList.) daar geef je precies aan hoe het moet gebeuren.
 
-**Codes button 1 - Frontend ** `color-show`
+**Codes button 1 - Frontend** `color-show`
 <br>Korte uitleg:
 Het element krijgt een andere kleur in de animatie op 0%. Deze animatie heeft een duration van 3 seconden.
 
 > CSS: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/style/style.css#L83-L100
 <br> Javascript: https://github.com/Maaike0904/fix-the-flow-ui-events/blob/main/assets/script/main.js#L11-L17
 
-**Codes button 2 - Design ** `down`
+**Codes button 2 - Design** `down`
 <br>Korte uitleg:
 Op 6 verschillende percentages krijgt de button een andere transform scale en translate Y.
 
